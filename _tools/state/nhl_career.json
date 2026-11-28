@@ -497,7 +497,7 @@
   "pos": "G"
  },
  "Artyom Duda|UTA": {
-  "asof": "2026-11-11",
+  "asof": "2026-11-28",
   "gp": null,
   "how": "none",
   "pid": null,
@@ -1484,8 +1484,8 @@
   "pos": "D"
  },
  "David Spacek|MIN": {
-  "asof": "2026-11-21",
-  "gp": 13,
+  "asof": "2026-11-28",
+  "gp": 17,
   "how": "exact",
   "pid": "8483766",
   "pos": "D"
@@ -2415,7 +2415,7 @@
   "pos": "C"
  },
  "Jack Devine|FLA": {
-  "asof": "2026-11-21",
+  "asof": "2026-11-28",
   "gp": 7,
   "how": "exact",
   "pid": "8483433",
@@ -2485,8 +2485,8 @@
   "pos": "D"
  },
  "Jack Williams|CBJ": {
-  "asof": "2026-11-17",
-  "gp": 5,
+  "asof": "2026-11-28",
+  "gp": 11,
   "how": "exact",
   "pid": "8485469",
   "pos": "C"
@@ -2646,7 +2646,7 @@
   "pos": "L"
  },
  "Jani Nyman|SEA": {
-  "asof": "2026-11-21",
+  "asof": "2026-11-28",
   "gp": 44,
   "how": "exact",
   "pid": "8483497",
@@ -3269,8 +3269,8 @@
   "pos": "G"
  },
  "Lenni Hameenaho|NJD": {
-  "asof": "2026-11-10",
-  "gp": 33,
+  "asof": "2026-11-28",
+  "gp": 37,
   "how": "exact",
   "pid": "8484177",
   "pos": "R"
@@ -3360,8 +3360,8 @@
   "pos": "G"
  },
  "Luca Del Bel Belluz|CBJ": {
-  "asof": "2026-11-10",
-  "gp": 38,
+  "asof": "2026-11-28",
+  "gp": 45,
   "how": "exact",
   "pid": "8483432",
   "pos": "C"
@@ -4214,7 +4214,7 @@
   "pos": "R"
  },
  "Nikita Klepov|ANA": {
-  "asof": "2026-11-21",
+  "asof": "2026-11-28",
   "gp": 4,
   "how": "exact",
   "pid": "8486052",
@@ -5570,6 +5570,13 @@
   "how": "exact",
   "pid": "8483684",
   "pos": "D"
+ },
+ "Tyson Kozak|BUF": {
+  "asof": "2026-11-28",
+  "gp": 82,
+  "how": "exact",
+  "pid": "8482896",
+  "pos": "C"
  },
  "Tyus Sparks|WSH": {
   "asof": "2026-11-24",
