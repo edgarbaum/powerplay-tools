@@ -622,6 +622,13 @@
   "pid": "8481827",
   "pos": "L"
  },
+ "Ben Steeves|NJD": {
+  "asof": "2026-11-29",
+  "gp": null,
+  "how": "exact",
+  "pid": "8484834",
+  "pos": "L"
+ },
  "Benjamin Kevan|NJD": {
   "asof": "2026-11-24",
   "gp": null,
@@ -677,6 +684,13 @@
   "how": "exact",
   "pid": "8482167",
   "pos": "R"
+ },
+ "Boko Imama|FLA": {
+  "asof": "2026-11-29",
+  "gp": 58,
+  "how": "prefix",
+  "pid": "8478147",
+  "pos": "L"
  },
  "Borya Valis|TOR": {
   "asof": "2026-11-24",
@@ -1532,6 +1546,13 @@
   "pid": "8485554",
   "pos": "L"
  },
+ "Djibril Toure|OTT": {
+  "asof": "2026-11-29",
+  "gp": null,
+  "how": "exact",
+  "pid": "8484534",
+  "pos": "D"
+ },
  "Dmitri Borichev|NSH": {
   "asof": "2026-11-24",
   "gp": null,
@@ -1694,8 +1715,8 @@
   "pos": "C"
  },
  "Elias Salomonsson|WPG": {
-  "asof": "2026-11-22",
-  "gp": 39,
+  "asof": "2026-11-29",
+  "gp": 43,
   "how": "exact",
   "pid": "8483510",
   "pos": "D"
@@ -2548,7 +2569,7 @@
   "pos": "D"
  },
  "Jagger Firkus|SEA": {
-  "asof": "2026-11-22",
+  "asof": "2026-11-29",
   "gp": 1,
   "how": "exact",
   "pid": "8483442",
@@ -3407,6 +3428,13 @@
   "how": "exact",
   "pid": "8485006",
   "pos": "L"
+ },
+ "Lucas Mercuri|TBL": {
+  "asof": "2026-11-29",
+  "gp": 1,
+  "how": "exact",
+  "pid": "8482518",
+  "pos": "C"
  },
  "Lucas Pettersson|ANA": {
   "asof": "2026-11-24",
@@ -4935,8 +4963,8 @@
   "pos": "C"
  },
  "Sebastian Cossa|UTA": {
-  "asof": "2026-11-22",
-  "gp": 11,
+  "asof": "2026-11-29",
+  "gp": 13,
   "how": "exact",
   "pid": "8482657",
   "pos": "G"
@@ -5369,7 +5397,7 @@
   "pos": "D"
  },
  "Travis Mitchell|ANA": {
-  "asof": "2026-11-22",
+  "asof": "2026-11-29",
   "gp": 23,
   "how": "exact",
   "pid": "8484262",
@@ -5425,8 +5453,8 @@
   "pos": "R"
  },
  "Trey Taylor|DAL": {
-  "asof": "2026-11-18",
-  "gp": 7,
+  "asof": "2026-11-29",
+  "gp": 9,
   "how": "exact",
   "pid": "8485468",
   "pos": "D"
