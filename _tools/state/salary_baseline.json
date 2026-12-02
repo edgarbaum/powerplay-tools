@@ -1102,6 +1102,15 @@
    "unconfirmed": false
   }
  },
- "open": {},
+ "open": {
+  "05nzz": {
+   "cls": "NEW SIGNING",
+   "fantrax": "1.00",
+   "name": "Simon Edvinsson",
+   "nhl": "DET",
+   "source": "9335052|2027-28",
+   "team": "Edmonton Oilers"
+  }
+ },
  "seeded": "2026-10-04"
 }
