@@ -707,7 +707,7 @@
   "pos": "D"
  },
  "Bradly Nadeau|CAR": {
-  "asof": "2026-11-25",
+  "asof": "2026-12-02",
   "gp": 18,
   "how": "exact",
   "pid": "8484203",
@@ -1029,7 +1029,7 @@
   "pos": "G"
  },
  "Carter Yakemchuk|OTT": {
-  "asof": "2026-11-25",
+  "asof": "2026-12-02",
   "gp": 19,
   "how": "exact",
   "pid": "8484759",
@@ -1652,7 +1652,7 @@
   "pos": "L"
  },
  "Dylan Hryckowian|DAL": {
-  "asof": "2026-11-25",
+  "asof": "2026-12-02",
   "gp": 2,
   "how": "exact",
   "pid": "8486130",
@@ -2078,6 +2078,13 @@
   "pid": "8483519",
   "pos": "L"
  },
+ "Glenn Gawdin|NYR": {
+  "asof": "2026-12-02",
+  "gp": 20,
+  "how": "exact",
+  "pid": "8478446",
+  "pos": "C"
+ },
  "Gracyn Sawchyn|FLA": {
   "asof": "2026-12-01",
   "gp": null,
@@ -2100,7 +2107,7 @@
   "pos": "L"
  },
  "Guillaume Brisebois|VAN": {
-  "asof": "2026-11-17",
+  "asof": "2026-12-02",
   "gp": 36,
   "how": "exact",
   "pid": "8478465",
@@ -2889,6 +2896,13 @@
   "how": "exact",
   "pid": "8486100",
   "pos": "R"
+ },
+ "Jonas Johansson|(N/A)": {
+  "asof": "2026-12-02",
+  "gp": null,
+  "how": "AMBIGUOUS",
+  "pid": null,
+  "pos": null
  },
  "Jonas Johansson|OTT": {
   "asof": "2026-11-16",
@@ -4641,7 +4655,7 @@
   "pos": "G"
  },
  "Remi Poirier|WSH": {
-  "asof": "2026-11-25",
+  "asof": "2026-12-02",
   "gp": null,
   "how": "exact",
   "pid": "8482465",
@@ -5744,6 +5758,13 @@
   "gp": 60,
   "how": "exact",
   "pid": "8481572",
+  "pos": "D"
+ },
+ "Ville Ottavainen|SEA": {
+  "asof": "2026-12-02",
+  "gp": 12,
+  "how": "exact",
+  "pid": "8482866",
   "pos": "D"
  },
  "Vincent Iorio|NYR": {
