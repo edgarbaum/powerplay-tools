@@ -336,8 +336,8 @@
   "pos": "C"
  },
  "Andre Lee|LAK": {
-  "asof": "2026-11-25",
-  "gp": 46,
+  "asof": "2026-12-04",
+  "gp": 50,
   "how": "exact",
   "pid": "8481732",
   "pos": "L"
@@ -546,8 +546,8 @@
   "pos": null
  },
  "Aydar Suniev|CGY": {
-  "asof": "2026-11-23",
-  "gp": 28,
+  "asof": "2026-12-04",
+  "gp": 33,
   "how": "exact",
   "pid": "8484234",
   "pos": "L"
@@ -616,7 +616,7 @@
   "pos": "D"
  },
  "Ben McCartney|UTA": {
-  "asof": "2026-11-27",
+  "asof": "2026-12-04",
   "gp": 5,
   "how": "exact",
   "pid": "8481827",
@@ -1491,8 +1491,8 @@
   "pos": "C"
  },
  "David Reinbacher|MTL": {
-  "asof": "2026-11-10",
-  "gp": 3,
+  "asof": "2026-12-04",
+  "gp": 7,
   "how": "exact",
   "pid": "8484220",
   "pos": "D"
@@ -1769,6 +1769,13 @@
   "how": "exact",
   "pid": "8485417",
   "pos": "C"
+ },
+ "Eric Pohlkamp|SJS": {
+  "asof": "2026-12-04",
+  "gp": 11,
+  "how": "exact",
+  "pid": "8484421",
+  "pos": "D"
  },
  "Erik Portillo|LAK": {
   "asof": "2026-12-01",
@@ -2456,6 +2463,13 @@
   "pid": "8483433",
   "pos": "R"
  },
+ "Jack Finley|STL": {
+  "asof": "2026-12-04",
+  "gp": 45,
+  "how": "exact",
+  "pid": "8482090",
+  "pos": "C"
+ },
  "Jack Hextall|CGY": {
   "asof": "2026-12-01",
   "gp": null,
@@ -2569,8 +2583,8 @@
   "pos": "R"
  },
  "Jacob Quillan|VAN": {
-  "asof": "2026-11-19",
-  "gp": 27,
+  "asof": "2026-12-04",
+  "gp": 33,
   "how": "exact",
   "pid": "8484901",
   "pos": "C"
@@ -3192,7 +3206,7 @@
   "pos": "G"
  },
  "Kirill Kirsanov|LAK": {
-  "asof": "2026-11-24",
+  "asof": "2026-12-04",
   "gp": null,
   "how": "exact",
   "pid": "8482922",
@@ -4717,6 +4731,13 @@
   "pid": "8481521",
   "pos": "D"
  },
+ "Rory Kerins|CGY": {
+  "asof": "2026-12-04",
+  "gp": 9,
+  "how": "exact",
+  "pid": "8482209",
+  "pos": "C"
+ },
  "Rudolfs Berzkalns|EDM": {
   "asof": "2026-12-01",
   "gp": null,
@@ -4739,8 +4760,8 @@
   "pos": "C"
  },
  "Rutger McGroarty|PIT": {
-  "asof": "2026-11-13",
-  "gp": 35,
+  "asof": "2026-12-04",
+  "gp": 44,
   "how": "exact",
   "pid": "8483487",
   "pos": "R"
@@ -5712,7 +5733,7 @@
   "pos": "L"
  },
  "Viking Gustafsson Nyberg|MIN": {
-  "asof": "2026-11-17",
+  "asof": "2026-12-04",
   "gp": 2,
   "how": "exact",
   "pid": "8486166",
@@ -6041,7 +6062,7 @@
   "pos": "R"
  },
  "Zach Metsa|BUF": {
-  "asof": "2026-11-27",
+  "asof": "2026-12-04",
   "gp": 62,
   "how": "exact",
   "pid": "8484305",
