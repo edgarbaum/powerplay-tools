@@ -1021,6 +1021,16 @@
    "source": "2027-28|6600000",
    "unconfirmed": false
   },
+  "05uap": {
+   "aav": 925000.0,
+   "fantrax": "975,000.27",
+   "first": "2027-28",
+   "last": "2028-29",
+   "name": "Alex Gagne",
+   "nhl": "COL",
+   "source": "2027-28|925000",
+   "unconfirmed": false
+  },
   "05w9c": {
    "aav": 18800000.0,
    "fantrax": "2,237,500.27",
@@ -1108,7 +1118,7 @@
    "fantrax": "1.00",
    "name": "Simon Edvinsson",
    "nhl": "DET",
-   "source": "9335052|2027-28",
+   "source": "9500000|2027-28",
    "team": "Edmonton Oilers"
   }
  },
