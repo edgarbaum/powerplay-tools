@@ -1512,8 +1512,8 @@
   "pos": "C"
  },
  "Declan Carlile|PIT": {
-  "asof": "2026-11-10",
-  "gp": 64,
+  "asof": "2026-12-05",
+  "gp": 70,
   "how": "exact",
   "pid": "8483398",
   "pos": "D"
@@ -1540,8 +1540,8 @@
   "pos": "G"
  },
  "Dillon Boucher|CHI": {
-  "asof": "2026-11-24",
-  "gp": 5,
+  "asof": "2026-12-05",
+  "gp": 9,
   "how": "exact",
   "pid": "8485554",
   "pos": "L"
@@ -2288,6 +2288,13 @@
   "pid": "8482411",
   "pos": "G"
  },
+ "Hunter Shepard|PIT": {
+  "asof": "2026-12-05",
+  "gp": 6,
+  "how": "exact",
+  "pid": "8482411",
+  "pos": "G"
+ },
  "Hunter St. Martin|FLA": {
   "asof": "2026-12-01",
   "gp": null,
@@ -2457,7 +2464,7 @@
   "pos": "C"
  },
  "Jack Devine|FLA": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-05",
   "gp": 7,
   "how": "exact",
   "pid": "8483433",
@@ -2534,8 +2541,8 @@
   "pos": "D"
  },
  "Jack Williams|CBJ": {
-  "asof": "2026-11-28",
-  "gp": 11,
+  "asof": "2026-12-05",
+  "gp": 13,
   "how": "exact",
   "pid": "8485469",
   "pos": "C"
@@ -2695,8 +2702,8 @@
   "pos": "L"
  },
  "Jani Nyman|SEA": {
-  "asof": "2026-11-28",
-  "gp": 44,
+  "asof": "2026-12-05",
+  "gp": 45,
   "how": "exact",
   "pid": "8483497",
   "pos": "R"
@@ -4277,7 +4284,7 @@
   "pos": "R"
  },
  "Nikita Klepov|ANA": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-05",
   "gp": 4,
   "how": "exact",
   "pid": "8486052",
@@ -5642,7 +5649,7 @@
   "pos": "D"
  },
  "Tyson Kozak|BUF": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-05",
   "gp": 82,
   "how": "exact",
   "pid": "8482896",
