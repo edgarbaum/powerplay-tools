@@ -623,7 +623,7 @@
   "pos": "L"
  },
  "Ben Steeves|NJD": {
-  "asof": "2026-11-29",
+  "asof": "2026-12-06",
   "gp": null,
   "how": "exact",
   "pid": "8484834",
@@ -686,8 +686,8 @@
   "pos": "R"
  },
  "Boko Imama|FLA": {
-  "asof": "2026-11-29",
-  "gp": 58,
+  "asof": "2026-12-06",
+  "gp": 61,
   "how": "prefix",
   "pid": "8478147",
   "pos": "L"
@@ -782,6 +782,13 @@
   "how": "exact",
   "pid": "8482132",
   "pos": "L"
+ },
+ "Brett Leason|SJS": {
+  "asof": "2026-12-06",
+  "gp": 228,
+  "how": "exact",
+  "pid": "8481517",
+  "pos": "R"
  },
  "Brian Halonen|BOS": {
   "asof": "2026-12-01",
@@ -1132,6 +1139,13 @@
   "how": "exact",
   "pid": "8482714",
   "pos": "R"
+ },
+ "Chase Wouters|VAN": {
+  "asof": "2026-12-06",
+  "gp": 4,
+  "how": "exact",
+  "pid": "8481163",
+  "pos": "C"
  },
  "Chase Wutzke|MIN": {
   "asof": "2026-12-01",
@@ -1547,7 +1561,7 @@
   "pos": "L"
  },
  "Djibril Toure|OTT": {
-  "asof": "2026-11-29",
+  "asof": "2026-12-06",
   "gp": null,
   "how": "exact",
   "pid": "8484534",
@@ -1715,8 +1729,8 @@
   "pos": "C"
  },
  "Elias Salomonsson|WPG": {
-  "asof": "2026-11-29",
-  "gp": 43,
+  "asof": "2026-12-06",
+  "gp": 46,
   "how": "exact",
   "pid": "8483510",
   "pos": "D"
@@ -2737,8 +2751,8 @@
   "pos": "R"
  },
  "Jaroslav Chmelar|NYR": {
-  "asof": "2026-11-26",
-  "gp": 44,
+  "asof": "2026-12-06",
+  "gp": 49,
   "how": "exact",
   "pid": "8482877",
   "pos": "R"
@@ -2889,6 +2903,13 @@
   "how": "exact",
   "pid": "8483753",
   "pos": "R"
+ },
+ "John Leonard|DET": {
+  "asof": "2026-12-06",
+  "gp": 84,
+  "how": "exact",
+  "pid": "8481077",
+  "pos": "L"
  },
  "John Ludvig|(N/A)": {
   "asof": "2026-12-01",
@@ -4430,6 +4451,13 @@
   "pid": null,
   "pos": null
  },
+ "Oliver Bonk|PHI": {
+  "asof": "2026-12-06",
+  "gp": 25,
+  "how": "exact",
+  "pid": "8484148",
+  "pos": "D"
+ },
  "Oliver Suvanto|WSH": {
   "asof": "2026-12-01",
   "gp": null,
@@ -4723,6 +4751,13 @@
   "how": "exact",
   "pid": "8484874",
   "pos": "C"
+ },
+ "Riley Tufte|NJD": {
+  "asof": "2026-12-06",
+  "gp": 28,
+  "how": "exact",
+  "pid": "8479362",
+  "pos": "L"
  },
  "Roby Jarventie|EDM": {
   "asof": "2026-12-01",
@@ -5446,7 +5481,7 @@
   "pos": "D"
  },
  "Travis Mitchell|ANA": {
-  "asof": "2026-11-29",
+  "asof": "2026-12-06",
   "gp": 23,
   "how": "exact",
   "pid": "8484262",
@@ -5502,7 +5537,7 @@
   "pos": "R"
  },
  "Trey Taylor|DAL": {
-  "asof": "2026-11-29",
+  "asof": "2026-12-06",
   "gp": 9,
   "how": "exact",
   "pid": "8485468",
@@ -5801,6 +5836,13 @@
   "how": "exact",
   "pid": "8482861",
   "pos": "D"
+ },
+ "Vinni Lettieri|TOR": {
+  "asof": "2026-12-06",
+  "gp": 164,
+  "how": "exact",
+  "pid": "8479968",
+  "pos": "C"
  },
  "Vinny Borgesi|TOR": {
   "asof": "2026-12-01",
