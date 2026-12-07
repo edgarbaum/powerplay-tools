@@ -763,7 +763,7 @@
   "pos": "D"
  },
  "Brendan Brisson|TOR": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": 27,
   "how": "exact",
   "pid": "8482153",
@@ -1197,8 +1197,8 @@
   "pos": "G"
  },
  "Clay Stevenson|WSH": {
-  "asof": "2026-11-22",
-  "gp": 10,
+  "asof": "2026-12-07",
+  "gp": 11,
   "how": "exact",
   "pid": "8483532",
   "pos": "G"
@@ -1827,7 +1827,7 @@
   "pos": "C"
  },
  "Ethan Edwards|NJD": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": null,
   "how": "exact",
   "pid": "8482194",
@@ -2464,7 +2464,7 @@
   "pos": "D"
  },
  "Jack Anderson|DAL": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": null,
   "how": "exact",
   "pid": "8486126",
@@ -4046,7 +4046,7 @@
   "pos": "D"
  },
  "Michael Hage|DET": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": null,
   "how": "exact",
   "pid": "8484799",
@@ -4403,7 +4403,7 @@
   "pos": "L"
  },
  "Noah Warren|ANA": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": 23,
   "how": "exact",
   "pid": "8483521",
@@ -4718,7 +4718,7 @@
   "pos": "R"
  },
  "Rieger Lorenz|MIN": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": 6,
   "how": "exact",
   "pid": "8483478",
@@ -5039,6 +5039,13 @@
   "pid": "8485427",
   "pos": "D"
  },
+ "Sean Behrens|COL": {
+  "asof": "2026-12-07",
+  "gp": null,
+  "how": "exact",
+  "pid": "8482676",
+  "pos": "D"
+ },
  "Sean Farrell|ANA": {
   "asof": "2026-12-01",
   "gp": 6,
@@ -5243,8 +5250,8 @@
   "pos": "D"
  },
  "Taylor Makar|COL": {
-  "asof": "2026-11-24",
-  "gp": 14,
+  "asof": "2026-12-07",
+  "gp": 20,
   "how": "exact",
   "pid": "8482953",
   "pos": "L"
@@ -5817,7 +5824,7 @@
   "pos": "L"
  },
  "Ville Heinola|VGK": {
-  "asof": "2026-11-30",
+  "asof": "2026-12-07",
   "gp": 60,
   "how": "exact",
   "pid": "8481572",
