@@ -33,6 +33,17 @@
    "source": "5400000|2026-27",
    "team": "Los Angeles Kings"
   },
+  "01xfq": {
+   "aav": 1746392.0,
+   "cls": "REAL DIFFERS",
+   "exp": 27,
+   "fantrax": "2,688,889.27",
+   "half": 873196,
+   "name": "Vladimir Tarasenko",
+   "nhl": "NYR",
+   "source": "1746392|2026-27",
+   "team": "Washington Capitals"
+  },
   "02noq": {
    "aav": 6000000.0,
    "cls": "REAL DIFFERS",
@@ -164,6 +175,17 @@
    "nhl": "WSH",
    "source": "1025000|2026-27",
    "team": "Montreal Canadiens"
+  },
+  "05nzz": {
+   "aav": 9500000.0,
+   "cls": "REAL DIFFERS",
+   "exp": 28,
+   "fantrax": "13,828,244.28",
+   "half": 4750000,
+   "name": "Simon Edvinsson",
+   "nhl": "DET",
+   "source": "9500000|2027-28",
+   "team": "Edmonton Oilers"
   },
   "05r30": {
    "aav": 980000.0,
@@ -1112,15 +1134,6 @@
    "unconfirmed": false
   }
  },
- "open": {
-  "05nzz": {
-   "cls": "NEW SIGNING",
-   "fantrax": "1.00",
-   "name": "Simon Edvinsson",
-   "nhl": "DET",
-   "source": "9500000|2027-28",
-   "team": "Edmonton Oilers"
-  }
- },
+ "open": {},
  "seeded": "2026-10-04"
 }
