@@ -28,8 +28,8 @@
   "pos": "D"
  },
  "Adam Beckman|COL": {
-  "asof": "2026-11-24",
-  "gp": 24,
+  "asof": "2026-12-10",
+  "gp": 32,
   "how": "exact",
   "pid": "8481550",
   "pos": "L"
@@ -189,7 +189,7 @@
   "pos": "L"
  },
  "Alex Gagne|COL": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": 2,
   "how": "exact",
   "pid": "8482942",
@@ -469,8 +469,8 @@
   "pos": "G"
  },
  "Arshdeep Bains|VAN": {
-  "asof": "2026-11-30",
-  "gp": 66,
+  "asof": "2026-12-10",
+  "gp": 68,
   "how": "exact",
   "pid": "8483395",
   "pos": "L"
@@ -511,7 +511,7 @@
   "pos": null
  },
  "Atlee Calvert|PIT": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": null,
   "how": "none",
   "pid": null,
@@ -706,8 +706,15 @@
   "pid": "8486177",
   "pos": "D"
  },
+ "Brad Lambert|WPG": {
+  "asof": "2026-12-10",
+  "gp": 42,
+  "how": "exact",
+  "pid": "8483471",
+  "pos": "C"
+ },
  "Bradly Nadeau|CAR": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-10",
   "gp": 18,
   "how": "exact",
   "pid": "8484203",
@@ -1631,8 +1638,8 @@
   "pos": "D"
  },
  "Dominic James|TBL": {
-  "asof": "2026-12-03",
-  "gp": 50,
+  "asof": "2026-12-10",
+  "gp": 52,
   "how": "exact",
   "pid": "8483752",
   "pos": "C"
@@ -1666,7 +1673,7 @@
   "pos": "L"
  },
  "Dylan Hryckowian|DAL": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-10",
   "gp": 2,
   "how": "exact",
   "pid": "8486130",
@@ -2128,7 +2135,7 @@
   "pos": "L"
  },
  "Guillaume Brisebois|VAN": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-10",
   "gp": 36,
   "how": "exact",
   "pid": "8478465",
@@ -2359,7 +2366,7 @@
   "pos": "L"
  },
  "Ilya Safonov|(N/A)": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": null,
   "how": "exact",
   "pid": "8482915",
@@ -2387,8 +2394,8 @@
   "pos": "D"
  },
  "Isaac Howard|EDM": {
-  "asof": "2026-12-01",
-  "gp": 43,
+  "asof": "2026-12-10",
+  "gp": 45,
   "how": "exact",
   "pid": "8483455",
   "pos": "L"
@@ -2569,7 +2576,7 @@
   "pos": "L"
  },
  "Jackson Parsons|OTT": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": null,
   "how": "exact",
   "pid": "8485142",
@@ -2827,6 +2834,13 @@
   "pid": "8484183",
   "pos": "R"
  },
+ "Jesse Pulkkinen|(N/A)": {
+  "asof": "2026-12-10",
+  "gp": null,
+  "how": "exact",
+  "pid": "8484766",
+  "pos": "D"
+ },
  "Jesse Pulkkinen|NYI": {
   "asof": "2026-12-08",
   "gp": null,
@@ -2940,7 +2954,7 @@
   "pos": "R"
  },
  "Jonas Johansson|(N/A)": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-10",
   "gp": null,
   "how": "AMBIGUOUS",
   "pid": null,
@@ -3178,7 +3192,7 @@
   "pos": "D"
  },
  "Kenny Connors|LAK": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": 5,
   "how": "exact",
   "pid": "8483675",
@@ -3863,6 +3877,13 @@
   "pid": "8483505",
   "pos": "C"
  },
+ "Matthew Robertson|NYR": {
+  "asof": "2026-12-10",
+  "gp": 81,
+  "how": "exact",
+  "pid": "8481525",
+  "pos": "D"
+ },
  "Matthew Seminoff|DAL": {
   "asof": "2026-12-08",
   "gp": 3,
@@ -4277,7 +4298,7 @@
   "pos": "G"
  },
  "Nico Myatovic|ANA": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": 8,
   "how": "exact",
   "pid": "8484201",
@@ -4704,7 +4725,7 @@
   "pos": "G"
  },
  "Remi Poirier|WSH": {
-  "asof": "2026-12-02",
+  "asof": "2026-12-10",
   "gp": null,
   "how": "exact",
   "pid": "8482465",
@@ -4956,7 +4977,7 @@
   "pos": "G"
  },
  "Samuel Honzek|CGY": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": 27,
   "how": "exact",
   "pid": "8484180",
@@ -5410,6 +5431,13 @@
   "pid": "8484855",
   "pos": "D"
  },
+ "Tomas Hamara|(N/A)": {
+  "asof": "2026-12-10",
+  "gp": null,
+  "how": "exact",
+  "pid": "8483683",
+  "pos": "D"
+ },
  "Tomas Hamara|OTT": {
   "asof": "2026-12-08",
   "gp": null,
@@ -5663,8 +5691,8 @@
   "pos": "C"
  },
  "Tyrel Bauer|WPG": {
-  "asof": "2026-12-03",
-  "gp": 23,
+  "asof": "2026-12-10",
+  "gp": 24,
   "how": "exact",
   "pid": "8482459",
   "pos": "D"
@@ -5677,7 +5705,7 @@
   "pos": "C"
  },
  "Tyson Hinds|ANA": {
-  "asof": "2026-12-03",
+  "asof": "2026-12-10",
   "gp": 23,
   "how": "exact",
   "pid": "8482731",
