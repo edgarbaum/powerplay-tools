@@ -447,6 +447,13 @@
   "pid": "8484787",
   "pos": "D"
  },
+ "Arseni Koromyslov|(N/A)": {
+  "asof": "2026-12-11",
+  "gp": null,
+  "how": "exact",
+  "pid": "8483705",
+  "pos": "D"
+ },
  "Arseni Koromyslov|STL": {
   "asof": "2026-12-08",
   "gp": null,
@@ -497,7 +504,7 @@
   "pos": "G"
  },
  "Artyom Duda|UTA": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-11",
   "gp": null,
   "how": "none",
   "pid": null,
@@ -546,7 +553,7 @@
   "pos": null
  },
  "Aydar Suniev|CGY": {
-  "asof": "2026-12-04",
+  "asof": "2026-12-11",
   "gp": 33,
   "how": "exact",
   "pid": "8484234",
@@ -602,7 +609,7 @@
   "pos": "R"
  },
  "Ben Jones|CGY": {
-  "asof": "2026-12-01",
+  "asof": "2026-12-11",
   "gp": 59,
   "how": "exact",
   "pid": "8480259",
@@ -616,7 +623,7 @@
   "pos": "D"
  },
  "Ben McCartney|UTA": {
-  "asof": "2026-12-04",
+  "asof": "2026-12-11",
   "gp": 5,
   "how": "exact",
   "pid": "8481827",
@@ -938,8 +945,8 @@
   "pos": "D"
  },
  "Cameron Crotty|VAN": {
-  "asof": "2026-11-25",
-  "gp": 15,
+  "asof": "2026-12-11",
+  "gp": 16,
   "how": "exact",
   "pid": "8480075",
   "pos": "D"
@@ -1043,8 +1050,8 @@
   "pos": "G"
  },
  "Carter Yakemchuk|OTT": {
-  "asof": "2026-12-02",
-  "gp": 19,
+  "asof": "2026-12-11",
+  "gp": 20,
   "how": "exact",
   "pid": "8484759",
   "pos": "D"
@@ -1407,8 +1414,8 @@
   "pos": "G"
  },
  "Daniil But|UTA": {
-  "asof": "2026-11-10",
-  "gp": 42,
+  "asof": "2026-12-11",
+  "gp": 54,
   "how": "exact",
   "pid": "8484388",
   "pos": "L"
@@ -1792,7 +1799,7 @@
   "pos": "C"
  },
  "Eric Pohlkamp|SJS": {
-  "asof": "2026-12-04",
+  "asof": "2026-12-11",
   "gp": 11,
   "how": "exact",
   "pid": "8484421",
@@ -2492,7 +2499,7 @@
   "pos": "R"
  },
  "Jack Finley|STL": {
-  "asof": "2026-12-04",
+  "asof": "2026-12-11",
   "gp": 45,
   "how": "exact",
   "pid": "8482090",
@@ -3248,7 +3255,7 @@
   "pos": "G"
  },
  "Kirill Kirsanov|LAK": {
-  "asof": "2026-12-04",
+  "asof": "2026-12-11",
   "gp": null,
   "how": "exact",
   "pid": "8482922",
@@ -4795,8 +4802,8 @@
   "pos": "D"
  },
  "Rory Kerins|CGY": {
-  "asof": "2026-12-04",
-  "gp": 9,
+  "asof": "2026-12-11",
+  "gp": 11,
   "how": "exact",
   "pid": "8482209",
   "pos": "C"
@@ -5369,8 +5376,8 @@
   "pos": "C"
  },
  "Tim Washe|ANA": {
-  "asof": "2026-12-01",
-  "gp": 69,
+  "asof": "2026-12-11",
+  "gp": 72,
   "how": "exact",
   "pid": "8485512",
   "pos": "C"
@@ -6041,7 +6048,7 @@
   "pos": "L"
  },
  "Xavier Bourgault|OTT": {
-  "asof": "2026-12-01",
+  "asof": "2026-12-11",
   "gp": 4,
   "how": "exact",
   "pid": "8482673",
