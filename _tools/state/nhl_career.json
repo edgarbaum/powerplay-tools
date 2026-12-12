@@ -2114,8 +2114,8 @@
   "pos": "L"
  },
  "Glenn Gawdin|NYR": {
-  "asof": "2026-12-02",
-  "gp": 20,
+  "asof": "2026-12-12",
+  "gp": 23,
   "how": "exact",
   "pid": "8478446",
   "pos": "C"
@@ -2317,7 +2317,7 @@
   "pos": "G"
  },
  "Hunter Shepard|PIT": {
-  "asof": "2026-12-05",
+  "asof": "2026-12-12",
   "gp": 6,
   "how": "exact",
   "pid": "8482411",
@@ -2492,7 +2492,7 @@
   "pos": "C"
  },
  "Jack Devine|FLA": {
-  "asof": "2026-12-05",
+  "asof": "2026-12-12",
   "gp": 7,
   "how": "exact",
   "pid": "8483433",
@@ -2730,8 +2730,8 @@
   "pos": "L"
  },
  "Jani Nyman|SEA": {
-  "asof": "2026-12-05",
-  "gp": 45,
+  "asof": "2026-12-12",
+  "gp": 46,
   "how": "exact",
   "pid": "8483497",
   "pos": "R"
@@ -4333,7 +4333,7 @@
   "pos": "R"
  },
  "Nikita Klepov|ANA": {
-  "asof": "2026-12-05",
+  "asof": "2026-12-12",
   "gp": 4,
   "how": "exact",
   "pid": "8486052",
@@ -4949,8 +4949,8 @@
   "pos": "L"
  },
  "Sam O'Reilly|TBL": {
-  "asof": "2026-11-10",
-  "gp": null,
+  "asof": "2026-12-12",
+  "gp": 10,
   "how": "exact",
   "pid": "8484770",
   "pos": "R"
@@ -5866,8 +5866,8 @@
   "pos": "D"
  },
  "Ville Ottavainen|SEA": {
-  "asof": "2026-12-02",
-  "gp": 12,
+  "asof": "2026-12-12",
+  "gp": 13,
   "how": "exact",
   "pid": "8482866",
   "pos": "D"
