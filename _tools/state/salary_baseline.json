@@ -209,6 +209,17 @@
    "source": "980000|2027-28",
    "team": "Montreal Canadiens"
   },
+  "05u0q": {
+   "aav": 953750.0,
+   "cls": "REAL DIFFERS",
+   "exp": 28,
+   "fantrax": "493,750.28",
+   "half": 476875,
+   "name": "Ty Gallagher",
+   "nhl": "BOS",
+   "source": "953750|2027-28",
+   "team": "New Jersey Devils"
+  },
   "05u6d": {
    "aav": 1013750.0,
    "cls": "REAL DIFFERS",
