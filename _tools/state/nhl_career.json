@@ -630,8 +630,8 @@
   "pos": "L"
  },
  "Ben Steeves|NJD": {
-  "asof": "2026-12-06",
-  "gp": null,
+  "asof": "2026-12-13",
+  "gp": 2,
   "how": "exact",
   "pid": "8484834",
   "pos": "L"
@@ -693,8 +693,8 @@
   "pos": "R"
  },
  "Boko Imama|FLA": {
-  "asof": "2026-12-06",
-  "gp": 61,
+  "asof": "2026-12-13",
+  "gp": 63,
   "how": "prefix",
   "pid": "8478147",
   "pos": "L"
@@ -1155,8 +1155,8 @@
   "pos": "R"
  },
  "Chase Wouters|VAN": {
-  "asof": "2026-12-06",
-  "gp": 4,
+  "asof": "2026-12-13",
+  "gp": 6,
   "how": "exact",
   "pid": "8481163",
   "pos": "C"
@@ -1575,7 +1575,7 @@
   "pos": "L"
  },
  "Djibril Toure|OTT": {
-  "asof": "2026-12-06",
+  "asof": "2026-12-13",
   "gp": null,
   "how": "exact",
   "pid": "8484534",
@@ -1743,8 +1743,8 @@
   "pos": "C"
  },
  "Elias Salomonsson|WPG": {
-  "asof": "2026-12-06",
-  "gp": 46,
+  "asof": "2026-12-13",
+  "gp": 50,
   "how": "exact",
   "pid": "8483510",
   "pos": "D"
@@ -1807,6 +1807,13 @@
  },
  "Erik Portillo|LAK": {
   "asof": "2026-12-08",
+  "gp": 1,
+  "how": "exact",
+  "pid": "8481707",
+  "pos": "G"
+ },
+ "Erik Portillo|PHI": {
+  "asof": "2026-12-13",
   "gp": 1,
   "how": "exact",
   "pid": "8481707",
@@ -2436,8 +2443,8 @@
   "pos": "C"
  },
  "Ivan Miroshnichenko|WSH": {
-  "asof": "2026-11-17",
-  "gp": 55,
+  "asof": "2026-12-13",
+  "gp": 61,
   "how": "exact",
   "pid": "8483491",
   "pos": "L"
@@ -2765,8 +2772,8 @@
   "pos": "R"
  },
  "Jaroslav Chmelar|NYR": {
-  "asof": "2026-12-06",
-  "gp": 49,
+  "asof": "2026-12-13",
+  "gp": 52,
   "how": "exact",
   "pid": "8482877",
   "pos": "R"
@@ -3913,8 +3920,8 @@
   "pos": "D"
  },
  "Matvei Gridin|CGY": {
-  "asof": "2026-11-30",
-  "gp": 65,
+  "asof": "2026-12-13",
+  "gp": 71,
   "how": "exact",
   "pid": "8484860",
   "pos": "R"
@@ -4480,8 +4487,8 @@
   "pos": null
  },
  "Oliver Bonk|PHI": {
-  "asof": "2026-12-06",
-  "gp": 25,
+  "asof": "2026-12-13",
+  "gp": 26,
   "how": "exact",
   "pid": "8484148",
   "pos": "D"
@@ -4781,8 +4788,8 @@
   "pos": "C"
  },
  "Riley Tufte|NJD": {
-  "asof": "2026-12-06",
-  "gp": 28,
+  "asof": "2026-12-13",
+  "gp": 30,
   "how": "exact",
   "pid": "8479362",
   "pos": "L"
@@ -5523,7 +5530,7 @@
   "pos": "D"
  },
  "Travis Mitchell|ANA": {
-  "asof": "2026-12-06",
+  "asof": "2026-12-13",
   "gp": 23,
   "how": "exact",
   "pid": "8484262",
@@ -5579,7 +5586,7 @@
   "pos": "R"
  },
  "Trey Taylor|DAL": {
-  "asof": "2026-12-06",
+  "asof": "2026-12-13",
   "gp": 9,
   "how": "exact",
   "pid": "8485468",
