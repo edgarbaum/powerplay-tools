@@ -1123,6 +1123,15 @@
    "unconfirmed": false
   }
  },
- "open": {},
+ "open": {
+  "04sy1": {
+   "cls": "NEW SIGNING",
+   "fantrax": "1.00",
+   "name": "Arthur Kaliyev",
+   "nhl": "MIN",
+   "source": "850000|2026-27",
+   "team": "Carolina Hurricanes"
+  }
+ },
  "seeded": "2026-10-04"
 }
