@@ -489,6 +489,13 @@
   "pid": "8481560",
   "pos": "R"
  },
+ "Arthur Kaliyev|MIN": {
+  "asof": "2026-12-16",
+  "gp": 204,
+  "how": "exact",
+  "pid": "8481560",
+  "pos": "R"
+ },
  "Arttu Hyry|DAL": {
   "asof": "2026-12-01",
   "gp": 51,
@@ -1533,8 +1540,8 @@
   "pos": "C"
  },
  "David Reinbacher|MTL": {
-  "asof": "2026-12-04",
-  "gp": 7,
+  "asof": "2026-12-16",
+  "gp": 11,
   "how": "exact",
   "pid": "8484220",
   "pos": "D"
@@ -2660,8 +2667,8 @@
   "pos": "R"
  },
  "Jacob Quillan|VAN": {
-  "asof": "2026-12-04",
-  "gp": 33,
+  "asof": "2026-12-16",
+  "gp": 39,
   "how": "exact",
   "pid": "8484901",
   "pos": "C"
@@ -4900,8 +4907,8 @@
   "pos": "C"
  },
  "Rutger McGroarty|PIT": {
-  "asof": "2026-12-04",
-  "gp": 44,
+  "asof": "2026-12-16",
+  "gp": 49,
   "how": "exact",
   "pid": "8483487",
   "pos": "R"
