@@ -448,7 +448,7 @@
   "pos": "D"
  },
  "Arseni Koromyslov|(N/A)": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": null,
   "how": "exact",
   "pid": "8483705",
@@ -511,7 +511,7 @@
   "pos": "G"
  },
  "Artyom Duda|UTA": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": null,
   "how": "none",
   "pid": null,
@@ -623,7 +623,7 @@
   "pos": "R"
  },
  "Ben Jones|CGY": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": 59,
   "how": "exact",
   "pid": "8480259",
@@ -637,7 +637,7 @@
   "pos": "D"
  },
  "Ben McCartney|UTA": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": 5,
   "how": "exact",
   "pid": "8481827",
@@ -959,8 +959,8 @@
   "pos": "D"
  },
  "Cameron Crotty|VAN": {
-  "asof": "2026-12-11",
-  "gp": 16,
+  "asof": "2026-12-18",
+  "gp": 17,
   "how": "exact",
   "pid": "8480075",
   "pos": "D"
@@ -1435,7 +1435,7 @@
   "pos": "G"
  },
  "Daniil But|UTA": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": 54,
   "how": "exact",
   "pid": "8484388",
@@ -1827,7 +1827,7 @@
   "pos": "C"
  },
  "Eric Pohlkamp|SJS": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": 11,
   "how": "exact",
   "pid": "8484421",
@@ -2408,8 +2408,8 @@
   "pos": "R"
  },
  "Ilya Protas|WSH": {
-  "asof": "2026-11-10",
-  "gp": 19,
+  "asof": "2026-12-18",
+  "gp": 36,
   "how": "exact",
   "pid": "8484999",
   "pos": "L"
@@ -2548,7 +2548,7 @@
   "pos": "R"
  },
  "Jack Finley|STL": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": 45,
   "how": "exact",
   "pid": "8482090",
@@ -2618,8 +2618,8 @@
   "pos": "D"
  },
  "Jack Williams|CBJ": {
-  "asof": "2026-12-05",
-  "gp": 13,
+  "asof": "2026-12-18",
+  "gp": 20,
   "how": "exact",
   "pid": "8485469",
   "pos": "C"
@@ -3311,15 +3311,15 @@
   "pos": "G"
  },
  "Kirill Kirsanov|LAK": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": null,
   "how": "exact",
   "pid": "8482922",
   "pos": "D"
  },
  "Kirill Kudryavtsev|VAN": {
-  "asof": "2026-12-01",
-  "gp": 5,
+  "asof": "2026-12-18",
+  "gp": 13,
   "how": "exact",
   "pid": "8483467",
   "pos": "D"
@@ -3528,8 +3528,8 @@
   "pos": "G"
  },
  "Luca Del Bel Belluz|CBJ": {
-  "asof": "2026-11-28",
-  "gp": 45,
+  "asof": "2026-12-18",
+  "gp": 54,
   "how": "exact",
   "pid": "8483432",
   "pos": "C"
@@ -4879,8 +4879,8 @@
   "pos": "D"
  },
  "Rory Kerins|CGY": {
-  "asof": "2026-12-11",
-  "gp": 11,
+  "asof": "2026-12-18",
+  "gp": 13,
   "how": "exact",
   "pid": "8482209",
   "pos": "C"
@@ -6146,7 +6146,7 @@
   "pos": "L"
  },
  "Xavier Bourgault|OTT": {
-  "asof": "2026-12-11",
+  "asof": "2026-12-18",
   "gp": 4,
   "how": "exact",
   "pid": "8482673",
