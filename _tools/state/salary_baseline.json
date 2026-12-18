@@ -1123,15 +1123,6 @@
    "unconfirmed": false
   }
  },
- "open": {
-  "04sy1": {
-   "cls": "EXPIRY CHECK",
-   "fantrax": "424,980.00",
-   "name": "Arthur Kaliyev",
-   "nhl": "MIN",
-   "source": "850000|2026-27",
-   "team": "Carolina Hurricanes"
-  }
- },
+ "open": {},
  "seeded": "2026-10-04"
 }
