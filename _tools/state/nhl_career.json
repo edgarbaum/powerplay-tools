@@ -2359,7 +2359,7 @@
   "pos": "G"
  },
  "Hunter Shepard|PIT": {
-  "asof": "2026-12-12",
+  "asof": "2026-12-19",
   "gp": 6,
   "how": "exact",
   "pid": "8482411",
@@ -2541,7 +2541,7 @@
   "pos": "C"
  },
  "Jack Devine|FLA": {
-  "asof": "2026-12-12",
+  "asof": "2026-12-19",
   "gp": 7,
   "how": "exact",
   "pid": "8483433",
@@ -2660,8 +2660,8 @@
   "pos": "C"
  },
  "Jacob Melanson|SEA": {
-  "asof": "2026-11-17",
-  "gp": 38,
+  "asof": "2026-12-19",
+  "gp": 54,
   "how": "exact",
   "pid": "8482874",
   "pos": "R"
@@ -2779,7 +2779,7 @@
   "pos": "L"
  },
  "Jani Nyman|SEA": {
-  "asof": "2026-12-12",
+  "asof": "2026-12-19",
   "gp": 46,
   "how": "exact",
   "pid": "8483497",
@@ -4403,7 +4403,7 @@
   "pos": "R"
  },
  "Nikita Klepov|ANA": {
-  "asof": "2026-12-12",
+  "asof": "2026-12-19",
   "gp": 4,
   "how": "exact",
   "pid": "8486052",
