@@ -726,6 +726,17 @@
    "source": "1575000|2028-29",
    "team": "New York Islanders"
   },
+  "072c2": {
+   "aav": 980000.0,
+   "cls": "REAL DIFFERS",
+   "exp": 28,
+   "fantrax": "1,025,000.28",
+   "half": 490000,
+   "name": "Matthew DiMarsico",
+   "nhl": "COL",
+   "source": "980000|2027-28",
+   "team": "Calgary Flames"
+  },
   "072em": {
    "aav": 979500.0,
    "cls": "REAL DIFFERS",
