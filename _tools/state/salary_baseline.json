@@ -913,6 +913,16 @@
    "source": "2027-28|10750000",
    "unconfirmed": false
   },
+  "04f80": {
+   "aav": 4500000.0,
+   "fantrax": "1,850,000.27",
+   "first": "2027-28",
+   "last": "2033-34",
+   "name": "Morgan Barron",
+   "nhl": "WPG",
+   "source": "2027-28|4500000",
+   "unconfirmed": true
+  },
   "04ldb": {
    "aav": 12500000.0,
    "fantrax": "6,250,000.27",
