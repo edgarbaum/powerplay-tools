@@ -553,8 +553,8 @@
   "pos": null
  },
  "Atley Calvert|PIT": {
-  "asof": "2026-12-15",
-  "gp": 8,
+  "asof": "2026-12-23",
+  "gp": 11,
   "how": "exact",
   "pid": "8483833",
   "pos": "C"
@@ -623,8 +623,8 @@
   "pos": "C"
  },
  "Ben Danford|TOR": {
-  "asof": "2026-12-15",
-  "gp": 1,
+  "asof": "2026-12-23",
+  "gp": 6,
   "how": "exact",
   "pid": "8484805",
   "pos": "D"
@@ -2723,8 +2723,8 @@
   "pos": "R"
  },
  "Jacob Quillan|VAN": {
-  "asof": "2026-12-16",
-  "gp": 39,
+  "asof": "2026-12-23",
+  "gp": 42,
   "how": "exact",
   "pid": "8484901",
   "pos": "C"
