@@ -1582,8 +1582,8 @@
   "pos": "D"
  },
  "David Spacek|MIN": {
-  "asof": "2026-11-28",
-  "gp": 17,
+  "asof": "2026-12-26",
+  "gp": 20,
   "how": "exact",
   "pid": "8483766",
   "pos": "D"
@@ -2415,7 +2415,7 @@
   "pos": "G"
  },
  "Hunter Shepard|PIT": {
-  "asof": "2026-12-19",
+  "asof": "2026-12-26",
   "gp": 6,
   "how": "exact",
   "pid": "8482411",
@@ -2597,7 +2597,7 @@
   "pos": "C"
  },
  "Jack Devine|FLA": {
-  "asof": "2026-12-19",
+  "asof": "2026-12-26",
   "gp": 7,
   "how": "exact",
   "pid": "8483433",
@@ -2835,7 +2835,7 @@
   "pos": "L"
  },
  "Jani Nyman|SEA": {
-  "asof": "2026-12-19",
+  "asof": "2026-12-26",
   "gp": 46,
   "how": "exact",
   "pid": "8483497",
@@ -4480,8 +4480,8 @@
   "pos": "G"
  },
  "Nico Myatovic|ANA": {
-  "asof": "2026-12-17",
-  "gp": 8,
+  "asof": "2026-12-26",
+  "gp": 11,
   "how": "exact",
   "pid": "8484201",
   "pos": "L"
@@ -4508,7 +4508,7 @@
   "pos": "R"
  },
  "Nikita Klepov|ANA": {
-  "asof": "2026-12-19",
+  "asof": "2026-12-26",
   "gp": 4,
   "how": "exact",
   "pid": "8486052",
