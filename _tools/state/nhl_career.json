@@ -728,8 +728,8 @@
   "pos": "R"
  },
  "Boko Imama|FLA": {
-  "asof": "2026-12-20",
-  "gp": 66,
+  "asof": "2026-12-27",
+  "gp": 67,
   "how": "prefix",
   "pid": "8478147",
   "pos": "L"
@@ -1099,8 +1099,8 @@
   "pos": "G"
  },
  "Carter Mazur|DET": {
-  "asof": "2026-12-14",
-  "gp": 29,
+  "asof": "2026-12-27",
+  "gp": 35,
   "how": "exact",
   "pid": "8482802",
   "pos": "L"
@@ -1211,8 +1211,8 @@
   "pos": "R"
  },
  "Chase Wouters|VAN": {
-  "asof": "2026-12-13",
-  "gp": 6,
+  "asof": "2026-12-27",
+  "gp": 12,
   "how": "exact",
   "pid": "8481163",
   "pos": "C"
@@ -1638,7 +1638,7 @@
   "pos": "L"
  },
  "Djibril Toure|OTT": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": null,
   "how": "exact",
   "pid": "8484534",
@@ -1820,8 +1820,8 @@
   "pos": "C"
  },
  "Elias Salomonsson|WPG": {
-  "asof": "2026-12-20",
-  "gp": 52,
+  "asof": "2026-12-27",
+  "gp": 54,
   "how": "exact",
   "pid": "8483510",
   "pos": "D"
@@ -1890,7 +1890,7 @@
   "pos": "G"
  },
  "Erik Portillo|PHI": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": 1,
   "how": "exact",
   "pid": "8481707",
@@ -2058,7 +2058,7 @@
   "pos": "G"
  },
  "Florian Xhekaj|MTL": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": 23,
   "how": "exact",
   "pid": "8484403",
@@ -2876,6 +2876,13 @@
   "pid": "8482877",
   "pos": "R"
  },
+ "Jason Polin|BUF": {
+  "asof": "2026-12-27",
+  "gp": 15,
+  "how": "exact",
+  "pid": "8484255",
+  "pos": "R"
+ },
  "Javon Moore|OTT": {
   "asof": "2026-12-22",
   "gp": null,
@@ -3164,8 +3171,8 @@
   "pos": "C"
  },
  "Joshua Kotai|NYI": {
-  "asof": "2026-12-15",
-  "gp": null,
+  "asof": "2026-12-27",
+  "gp": 1,
   "how": "exact",
   "pid": "8486136",
   "pos": "G"
@@ -3276,7 +3283,7 @@
   "pos": "L"
  },
  "Kai Uchacz|VGK": {
-  "asof": "2026-12-15",
+  "asof": "2026-12-27",
   "gp": 3,
   "how": "exact",
   "pid": "8485251",
@@ -3673,6 +3680,13 @@
   "how": "exact",
   "pid": "8484767",
   "pos": "C"
+ },
+ "Lucas Wahlin|WPG": {
+  "asof": "2026-12-27",
+  "gp": null,
+  "how": "exact",
+  "pid": "8486141",
+  "pos": "R"
  },
  "Ludvig Jansson|FLA": {
   "asof": "2026-12-22",
@@ -4214,8 +4228,8 @@
   "pos": "C"
  },
  "Maxwell Crozier|TBL": {
-  "asof": "2026-11-12",
-  "gp": 63,
+  "asof": "2026-12-27",
+  "gp": 80,
   "how": "prefix",
   "pid": "8481719",
   "pos": "D"
@@ -4984,7 +4998,7 @@
   "pos": "C"
  },
  "Riley Tufte|NJD": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": 30,
   "how": "exact",
   "pid": "8479362",
@@ -5082,7 +5096,7 @@
   "pos": "C"
  },
  "Ryan Tverberg|TOR": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": 9,
   "how": "exact",
   "pid": "8482525",
@@ -5243,8 +5257,8 @@
   "pos": "D"
  },
  "Scott Morrow|NYR": {
-  "asof": "2026-12-20",
-  "gp": 66,
+  "asof": "2026-12-27",
+  "gp": 68,
   "how": "exact",
   "pid": "8482666",
   "pos": "D"
@@ -5285,8 +5299,8 @@
   "pos": "C"
  },
  "Sebastian Cossa|UTA": {
-  "asof": "2026-12-20",
-  "gp": 15,
+  "asof": "2026-12-27",
+  "gp": 16,
   "how": "exact",
   "pid": "8482657",
   "pos": "G"
@@ -5733,7 +5747,7 @@
   "pos": "D"
  },
  "Travis Mitchell|ANA": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": 23,
   "how": "exact",
   "pid": "8484262",
@@ -5789,7 +5803,7 @@
   "pos": "R"
  },
  "Trey Taylor|DAL": {
-  "asof": "2026-12-20",
+  "asof": "2026-12-27",
   "gp": 9,
   "how": "exact",
   "pid": "8485468",
