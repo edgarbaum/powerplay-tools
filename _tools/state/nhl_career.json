@@ -553,8 +553,8 @@
   "pos": null
  },
  "Atley Calvert|PIT": {
-  "asof": "2026-12-23",
-  "gp": 11,
+  "asof": "2026-12-30",
+  "gp": 13,
   "how": "exact",
   "pid": "8483833",
   "pos": "C"
@@ -1638,7 +1638,7 @@
   "pos": "G"
  },
  "Dillon Boucher|CHI": {
-  "asof": "2026-12-17",
+  "asof": "2026-12-30",
   "gp": 10,
   "how": "exact",
   "pid": "8485554",
@@ -4492,6 +4492,13 @@
   "how": "exact",
   "pid": "8484760",
   "pos": "C"
+ },
+ "Nicholas Kempf|WSH": {
+  "asof": "2026-12-30",
+  "gp": null,
+  "how": "exact",
+  "pid": "8485023",
+  "pos": "G"
  },
  "Nicholas Moldenhauer|TOR": {
   "asof": "2026-12-29",
