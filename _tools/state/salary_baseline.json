@@ -1154,6 +1154,15 @@
    "unconfirmed": false
   }
  },
- "open": {},
+ "open": {
+  "06rnr": {
+   "cls": "NEW SIGNING",
+   "fantrax": "1.00",
+   "name": "Maddox Dagenais",
+   "nhl": "STL",
+   "source": "1075000|2028-29",
+   "team": "Florida Panthers"
+  }
+ },
  "seeded": "2026-10-04"
 }
