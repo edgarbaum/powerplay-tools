@@ -469,7 +469,7 @@
   "pos": "D"
  },
  "Arseni Koromyslov|(N/A)": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": null,
   "how": "exact",
   "pid": "8483705",
@@ -532,7 +532,7 @@
   "pos": "G"
  },
  "Artyom Duda|UTA": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": null,
   "how": "none",
   "pid": null,
@@ -644,7 +644,7 @@
   "pos": "R"
  },
  "Ben Jones|CGY": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 59,
   "how": "exact",
   "pid": "8480259",
@@ -658,7 +658,7 @@
   "pos": "D"
  },
  "Ben McCartney|UTA": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 5,
   "how": "exact",
   "pid": "8481827",
@@ -994,7 +994,7 @@
   "pos": "D"
  },
  "Cameron Crotty|VAN": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 17,
   "how": "exact",
   "pid": "8480075",
@@ -1477,7 +1477,7 @@
   "pos": "G"
  },
  "Daniil But|UTA": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 54,
   "how": "exact",
   "pid": "8484388",
@@ -1722,8 +1722,8 @@
   "pos": "D"
  },
  "Dominic James|TBL": {
-  "asof": "2026-12-24",
-  "gp": 52,
+  "asof": "2027-01-01",
+  "gp": 55,
   "how": "exact",
   "pid": "8483752",
   "pos": "C"
@@ -1883,7 +1883,7 @@
   "pos": "C"
  },
  "Eric Pohlkamp|SJS": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 11,
   "how": "exact",
   "pid": "8484421",
@@ -2485,8 +2485,8 @@
   "pos": "R"
  },
  "Ilya Protas|WSH": {
-  "asof": "2026-12-25",
-  "gp": 38,
+  "asof": "2027-01-01",
+  "gp": 42,
   "how": "exact",
   "pid": "8484999",
   "pos": "L"
@@ -2625,7 +2625,7 @@
   "pos": "R"
  },
  "Jack Finley|STL": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 45,
   "how": "exact",
   "pid": "8482090",
@@ -3416,7 +3416,7 @@
   "pos": "G"
  },
  "Kirill Kirsanov|LAK": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": null,
   "how": "exact",
   "pid": "8482922",
@@ -5054,7 +5054,7 @@
   "pos": "D"
  },
  "Rory Kerins|CGY": {
-  "asof": "2026-12-25",
+  "asof": "2027-01-01",
   "gp": 13,
   "how": "exact",
   "pid": "8482209",
@@ -5236,7 +5236,7 @@
   "pos": "G"
  },
  "Samuel Honzek|CGY": {
-  "asof": "2026-12-24",
+  "asof": "2027-01-01",
   "gp": 27,
   "how": "exact",
   "pid": "8484180",
@@ -5964,8 +5964,8 @@
   "pos": "C"
  },
  "Tyrel Bauer|WPG": {
-  "asof": "2026-12-24",
-  "gp": 26,
+  "asof": "2027-01-01",
+  "gp": 29,
   "how": "exact",
   "pid": "8482459",
   "pos": "D"
@@ -6125,7 +6125,7 @@
   "pos": "L"
  },
  "Viliam Kmec|VGK": {
-  "asof": "2026-12-22",
+  "asof": "2027-01-01",
   "gp": null,
   "how": "exact",
   "pid": "8485138",
