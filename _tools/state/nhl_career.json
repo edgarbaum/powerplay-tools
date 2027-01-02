@@ -1169,7 +1169,7 @@
   "pos": "D"
  },
  "Charlie Stramel|MIN": {
-  "asof": "2026-12-15",
+  "asof": "2027-01-02",
   "gp": null,
   "how": "exact",
   "pid": "8484231",
@@ -1589,7 +1589,7 @@
   "pos": "D"
  },
  "David Spacek|MIN": {
-  "asof": "2026-12-26",
+  "asof": "2027-01-02",
   "gp": 20,
   "how": "exact",
   "pid": "8483766",
@@ -2422,7 +2422,7 @@
   "pos": "G"
  },
  "Hunter Shepard|PIT": {
-  "asof": "2026-12-26",
+  "asof": "2027-01-02",
   "gp": 6,
   "how": "exact",
   "pid": "8482411",
@@ -2618,7 +2618,7 @@
   "pos": "C"
  },
  "Jack Devine|FLA": {
-  "asof": "2026-12-26",
+  "asof": "2027-01-02",
   "gp": 7,
   "how": "exact",
   "pid": "8483433",
@@ -2856,7 +2856,7 @@
   "pos": "L"
  },
  "Jani Nyman|SEA": {
-  "asof": "2026-12-26",
+  "asof": "2027-01-02",
   "gp": 46,
   "how": "exact",
   "pid": "8483497",
@@ -4529,8 +4529,8 @@
   "pos": "G"
  },
  "Nico Myatovic|ANA": {
-  "asof": "2026-12-26",
-  "gp": 11,
+  "asof": "2027-01-02",
+  "gp": 14,
   "how": "exact",
   "pid": "8484201",
   "pos": "L"
@@ -4557,7 +4557,7 @@
   "pos": "R"
  },
  "Nikita Klepov|ANA": {
-  "asof": "2026-12-26",
+  "asof": "2027-01-02",
   "gp": 4,
   "how": "exact",
   "pid": "8486052",
@@ -5082,8 +5082,8 @@
   "pos": "C"
  },
  "Rutger McGroarty|PIT": {
-  "asof": "2026-12-16",
-  "gp": 49,
+  "asof": "2027-01-02",
+  "gp": 57,
   "how": "exact",
   "pid": "8483487",
   "pos": "R"
