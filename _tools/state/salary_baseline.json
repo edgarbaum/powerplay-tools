@@ -638,6 +638,17 @@
    "source": "965000|2028-29",
    "team": "San Jose Sharks"
   },
+  "06rnr": {
+   "aav": 1075000.0,
+   "cls": "REAL DIFFERS",
+   "exp": 29,
+   "fantrax": "787,500.29",
+   "half": 537500,
+   "name": "Maddox Dagenais",
+   "nhl": "STL",
+   "source": "1075000|2028-29",
+   "team": "Florida Panthers"
+  },
   "06rus": {
    "aav": 2474167.0,
    "cls": "REAL DIFFERS",
@@ -872,6 +883,16 @@
    "nhl": "DET",
    "source": "2027-28|13000000",
    "unconfirmed": false
+  },
+  "03w5q": {
+   "aav": 950000.0,
+   "fantrax": "1,200,000.27",
+   "first": "2027-28",
+   "last": "2028-29",
+   "name": "Joe Veleno",
+   "nhl": "NYR",
+   "source": "2027-28|950000",
+   "unconfirmed": true
   },
   "0457f": {
    "aav": 11700000.0,
@@ -1154,15 +1175,6 @@
    "unconfirmed": false
   }
  },
- "open": {
-  "06rnr": {
-   "cls": "NEW SIGNING",
-   "fantrax": "1.00",
-   "name": "Maddox Dagenais",
-   "nhl": "STL",
-   "source": "1075000|2028-29",
-   "team": "Florida Panthers"
-  }
- },
+ "open": {},
  "seeded": "2026-10-04"
 }
